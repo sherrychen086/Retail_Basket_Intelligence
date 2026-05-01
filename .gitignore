@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Local datasets are large and should not be committed.
+dataset/*.csv
+!dataset/.gitkeep
+
+# Generated local outputs
+*.log
+
